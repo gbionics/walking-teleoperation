@@ -13,10 +13,10 @@
   <!-- Modules -->
   <module>
     <name>yarprobotinterface</name>
-    <parameters>--config HapticGlove.xml</parameters>
+    <parameters>--config ManusGlove.xml</parameters>
     <environment>YARP_FORWARD_LOG_ENABLE=0</environment>
     <description>Run SenseGlove Wearable Device</description>
-    <node>icub-virtualizer</node>
+    <node>teleop</node>
     <tag>SenseGlove</tag>
   </module>
 
@@ -25,7 +25,7 @@
     <parameters>--config RobotStateProvider_ergoCub_openxr_ifeel.xml --xy_scale 0.7 --z_scale 0.7</parameters>
     <environment>YARP_FORWARD_LOG_ENABLE=0</environment>
     <description>Run IK HDE Device</description>
-    <node>localhost</node>
+    <node>teleop</node>
     <tag>RobotStateProvider</tag>
   </module>
 
@@ -34,7 +34,7 @@
     <parameters>--from HumanStateVisualizer_ergoCub_openxr_ifeel.ini</parameters>
     <environment>YARP_FORWARD_LOG_ENABLE=0</environment>
     <description>Run IK HDE Device</description>
-    <node>localhost</node>
+    <node>teleop</node>
     <tag>RobotStateProvider</tag>
     <dependencies>
       <port timeout="15.0">/ergoCub/RobotStateServer/state:o</port>
@@ -45,7 +45,7 @@
   <module>
     <name>iFeelWalkingRetargetingModule</name>
     <parameters>--from iFeelWalkingRetargeting.ini</parameters>
-    <node>localhost</node>
+    <node>teleop</node>
   </module>
 
   <!-- Connections -->

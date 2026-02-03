@@ -20,7 +20,7 @@
   <module>
     <name>SRanipalModule</name>
     <parameters>--skipEyeCalibration --robot ergocub --noEyebrows --noEyelids --gazeVelocityGain 2.0 --gazeDeadzone 0.1 --gazeDeadzoneActivationOffset 0.1 --gazeDeadzoneMinActivationTime 0.2 --eyesVersionName none --eyesVergenceName none --eyesTiltName camera_tilt --blinkToDisableGUIs "(0)" --headControlBoardName head_slow</parameters>
-    <node>icub-virtualizer</node>
+    <node>teleop</node>
   </module>
 
   <module>
@@ -38,7 +38,7 @@
   <module>
     <name>yarprobotinterface</name>
     <parameters>--config launch-yarp-robot-logger.xml</parameters>
-    <node>ergocub-laptop</node>
+    <node>ergocub002-lap</node>
     <workdir>/home/ergocub/Desktop/walking_logger</workdir>
   </module>
 
@@ -57,15 +57,15 @@
   </connection>
 
   <connection>
-      <from>/WearableData/HapticGlove/LeftHand/data:o</from>
-      <to>/WearableData/HapticGlove/LeftHand/data:i</to>
-      <protocol>fast_tcp</protocol>
+    <from>/WearableData/HapticGlove/LeftHand/data:o</from>
+    <to>/WearableData/HapticGlove/LeftHand/data:i</to>
+    <protocol>fast_tcp</protocol>
   </connection>
 
   <connection>
-      <from>/WearableData/HapticGlove/RightHand/data:o</from>
-      <to>/WearableData/HapticGlove/RightHand/data:i</to>
-      <protocol>fast_tcp</protocol>
+    <from>/WearableData/HapticGlove/RightHand/data:o</from>
+    <to>/WearableData/HapticGlove/RightHand/data:i</to>
+    <protocol>fast_tcp</protocol>
   </connection>
 
   <connection>
