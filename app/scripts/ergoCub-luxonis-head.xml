@@ -1,0 +1,32 @@
+<application>
+
+  <name>ergoCub-luxonis-head</name>
+
+
+  <module>
+    <name>yarpdev</name>
+    <parameters>--from openXRHeadsetParameters.ini --mono_eye false --split_eye_ports true</parameters>
+    <node>teleop</node>
+  </module>
+
+
+  <module>
+    <workdir>/usr/local/src/robot/ami/team-phoenix/luxonis/</workdir>
+    <name>bash</name>
+    <parameters>run_luxonis_head.sh</parameters>
+    <node>localhost</node>
+  </module>
+
+    <connection>
+    <from>/luxonis/image/cam_a/rgbImage:o</from>
+    <to>/headset/display/right:i</to>
+    <protocol>mjpeg</protocol>
+  </connection>
+
+  <connection>
+    <from>/luxonis/image/cam_d/rgbImage:o</from>
+    <to>/headset/display/left:i</to>
+    <protocol>mjpeg</protocol>
+  </connection>
+
+</application>

@@ -1,0 +1,14 @@
+<application>
+
+  <name>ergoCub-cameras</name>
+  <description>Application to run the different possible cameras</description>
+
+  <application>
+    <name> ergoCub-luxonis-head</name>
+  </application>
+
+  <application>
+    <name> ergoCub-realsense-head</name>
+  </application>
+
+</application>

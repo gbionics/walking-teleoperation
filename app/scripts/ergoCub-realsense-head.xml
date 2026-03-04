@@ -1,0 +1,22 @@
+<application>
+  <name>ergoCub-realsense-head</name>
+  <module>
+    <name>yarpdev</name>
+    <parameters>--from openXRHeadsetParameters.ini</parameters>
+    <node>teleop</node>
+  </module>
+
+  <module>
+    <name>yarprobotinterface</name>
+    <parameters>--config realsense2.xml</parameters>
+    <node>ergocub-head</node>
+  </module>
+
+  <!-- Connections -->
+  <connection>
+    <from>/depthCamera/rgbImage:o</from>
+    <to>/headset/display:i</to>
+    <protocol>mjpeg</protocol>
+  </connection>
+
+</application>
