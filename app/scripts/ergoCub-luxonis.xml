@@ -1,6 +1,6 @@
 <application>
 
-  <name>ergoCub-luxonis-head</name>
+  <name>ergoCub-luxonis</name>
 
 
   <module>
@@ -13,18 +13,18 @@
   <module>
     <workdir>/usr/local/src/robot/ami/team-phoenix/luxonis/</workdir>
     <name>bash</name>
-    <parameters>run_luxonis_head.sh</parameters>
+    <parameters>run_luxonis.sh config.toml</parameters>
     <node>localhost</node>
   </module>
 
     <connection>
-    <from>/luxonis/image/cam_a/rgbImage:o</from>
+    <from>/luxonis/image/right_eye/cam_a/rgbImage:o</from>
     <to>/headset/display/right:i</to>
     <protocol>mjpeg</protocol>
   </connection>
 
   <connection>
-    <from>/luxonis/image/cam_d/rgbImage:o</from>
+    <from>/luxonis/image/left_eye/cam_d_2/rgbImage:o</from>
     <to>/headset/display/left:i</to>
     <protocol>mjpeg</protocol>
   </connection>
