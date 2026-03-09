@@ -4,7 +4,7 @@
   <description>Application to run the different possible cameras</description>
 
   <application>
-    <name> ergoCub-luxonis-head</name>
+    <name> ergoCub-luxonis</name>
   </application>
 
   <application>
